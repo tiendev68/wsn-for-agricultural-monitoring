@@ -1,0 +1,28 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+# PlatformIO
+Gateway_ESP32/.pio/
+
+# IDE settings
+.vscode/
+**/.vscode/
+*.uvguix.*
+*.uvoptx
+
+# Keil build outputs
+Node_x/MDK-ARM/Node_x/*.axf
+Node_x/MDK-ARM/Node_x/*.hex
+Node_x/MDK-ARM/Node_x/*.o
+Node_x/MDK-ARM/Node_x/*.d
+Node_x/MDK-ARM/Node_x/*.map
+Node_x/MDK-ARM/Node_x/*.htm
+Node_x/MDK-ARM/Node_x/*.lnp
+Node_x/MDK-ARM/Node_x/*.dep
+
+# OS files
+.DS_Store
+Thumbs.db
