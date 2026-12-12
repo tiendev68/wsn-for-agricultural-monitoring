@@ -209,6 +209,9 @@ The telemetry naming convention associates measurements with their corresponding
 ```text
 WSN/
 │
+├──doc/
+│   └── WSN_DOC.pdf
+│
 ├── Node_x/
 │   ├── Core/
 │   │   ├── Inc/
